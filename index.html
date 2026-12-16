@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demz Daub — Full-Stack .NET Developer</title>
+  <meta name="description" content="Portfolio of Judems “Demz” Daub, a full-stack .NET developer in Davao City building web apps, Blazor systems, and media-streaming tools." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo__mark">DD</span>
+        <span class="logo__text">demz<span class="accent">.dev</span></span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn btn--small btn--primary">Hire me</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="dot"></span> Open to new roles &amp; freelance work</p>
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Demz</span>.<br />
+            I build <span class="type" id="typewriter"></span><span class="caret" aria-hidden="true"></span>
+          </h1>
+          <p class="hero__lead">
+            Full-stack .NET developer with 8+ years of experience across ASP.NET Core,
+            Blazor, and Azure. I ship straightforward, maintainable software — from
+            internal business systems to media-streaming platforms.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>8+</strong><span>Years experience</span></li>
+            <li><strong>3</strong><span>Companies</span></li>
+            <li><strong>2</strong><span>Ongoing freelance clients</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__card" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="terminal__title">Developer.cs</span>
+            </div>
+            <pre class="terminal__body"><code><span class="c-key">public class</span> <span class="c-type">Developer</span>
+{
+    <span class="c-key">public string</span> Name => <span class="c-str">"Demz Daub"</span>;
+    <span class="c-key">public string</span> Role => <span class="c-str">"Full-Stack .NET Engineer"</span>;
+    <span class="c-key">public string[]</span> Stack =>
+        <span class="c-key">new</span>[]
+        {
+            <span class="c-str">"C#"</span>, <span class="c-str">"ASP.NET Core"</span>,
+            <span class="c-str">"Blazor"</span>, <span class="c-str">"EF Core"</span>,
+            <span class="c-str">"Azure"</span>, <span class="c-str">"SQL / MariaDB"</span>
+        };
+
+    <span class="c-key">public bool</span> ShipsCleanCode() => <span class="c-key">true</span>;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">01 — About</span>
+          <h2 class="section__title">Practical software, built to last</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a full-stack .NET developer based in Davao City. I started out as
+              an in-house systems developer for a cooperative, moved into ERP
+              customization, and now work as a Software Engineer II building web
+              applications and media tooling for clients.
+            </p>
+            <p>
+              I prefer clean architecture with clear repository/service boundaries,
+              consistent patterns, and the simplest solution that solves the problem.
+              I also use AI assistants like Claude daily to move faster without
+              giving up code quality.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <span class="highlight__icon">⚙️</span>
+                <h3>Clean Architecture</h3>
+                <p>Layered, testable code with reusable components and consistent patterns.</p>
+              </div>
+              <div class="highlight">
+                <span class="highlight__icon">☁️</span>
+                <h3>Azure &amp; Delivery</h3>
+                <p>App Service, Blob Storage, Front Door, and CI/CD pipelines.</p>
+              </div>
+              <div class="highlight">
+                <span class="highlight__icon">🎞️</span>
+                <h3>Media &amp; Streaming</h3>
+                <p>Shaka Player, DASH packaging, and frame-accurate timecode.</p>
+              </div>
+            </div>
+          </div>
+          <aside class="about-card reveal">
+            <div class="about-card__row"><span>Location</span><strong>Davao City, PH</strong></div>
+            <div class="about-card__row"><span>Focus</span><strong>Full-stack .NET / Blazor</strong></div>
+            <div class="about-card__row"><span>Experience</span><strong>8+ years</strong></div>
+            <div class="about-card__row"><span>Education</span><strong>BS IT, Davao Vision College</strong></div>
+            <!-- TODO: replace with your real email address -->
+            <a href="mailto:your-email@example.com" class="btn btn--primary btn--full">Email me</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">02 — Skills</span>
+          <h2 class="section__title">Tools of the trade</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3><span class="skill-card__icon">🧩</span> Backend</h3>
+            <div class="chips">
+              <span class="chip">C#</span>
+              <span class="chip">.NET</span>
+              <span class="chip">ASP.NET Core</span>
+              <span class="chip">ASP.NET MVC</span>
+              <span class="chip">Entity Framework Core</span>
+              <span class="chip">SqlSugar</span>
+              <span class="chip">SignalR</span>
+              <span class="chip">MailKit</span>
+              <span class="chip">Microservices</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <h3><span class="skill-card__icon">🖥️</span> Frontend &amp; Desktop</h3>
+            <div class="chips">
+              <span class="chip">Blazor</span>
+              <span class="chip">Fluent UI Blazor</span>
+              <span class="chip">Telerik / Kendo UI</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">Bootstrap 5</span>
+              <span class="chip">WinForms</span>
+              <span class="chip">.NET MAUI</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <h3><span class="skill-card__icon">☁️</span> Cloud &amp; Media</h3>
+            <div class="chips">
+              <span class="chip">Azure App Service</span>
+              <span class="chip">Azure Blob Storage</span>
+              <span class="chip">Azure Front Door</span>
+              <span class="chip">CI/CD</span>
+              <span class="chip">Shaka Player</span>
+              <span class="chip">DASH / Adaptive Streaming</span>
+              <span class="chip">FFmpeg</span>
+              <span class="chip">Bento4</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <h3><span class="skill-card__icon">🗄️</span> Data &amp; Testing</h3>
+            <div class="chips">
+              <span class="chip">SQL Server</span>
+              <span class="chip">MySQL / MariaDB</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Stored Procedures</span>
+              <span class="chip">Acumatica ERP Customization</span>
+              <span class="chip">Crystal Reports</span>
+              <span class="chip">xUnit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">03 — Experience</span>
+          <h2 class="section__title">Where I've worked</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <div class="timeline__top">
+                <h3>Software Engineer II</h3>
+                <span class="timeline__date">Jul 2022 — Present</span>
+              </div>
+              <p class="timeline__company">FilAm Software Tech., Inc. · Davao City</p>
+              <ul>
+                <li>Build and maintain a media-player platform (ASP.NET MVC, Kendo UI, Azure) for a post-production client, including custom Shaka Player UI and SMPTE drop-frame timecode display.</li>
+                <li>Own an FFmpeg/Bento4 pipeline that converts ProRes masters to H.264/AAC DASH streams served from Azure Blob Storage behind Front Door.</li>
+                <li>Built a Clean Architecture .NET console app that enforces access policies and sends HTML email notifications via MailKit and EF Core.</li>
+                <li>Refactored stored procedures, watermarking, and login/change-password flows for performance and usability.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <div class="timeline__top">
+                <h3>System Developer</h3>
+                <span class="timeline__date">Mar 2022 — Aug 2022</span>
+              </div>
+              <p class="timeline__company">INFOSOFT Consulting Corp.</p>
+              <ul>
+                <li>Customized Acumatica ERP to fit client business processes.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <div class="timeline__top">
+                <h3>Freelance Developer</h3>
+                <span class="timeline__date">Mar 2021 — Present</span>
+              </div>
+              <p class="timeline__company">Independent · Davao City</p>
+              <ul>
+                <li>Technical support and development for Petron Fuel Company's inventory tracking system (since March 2021).</li>
+                <li>Designed and built a vehicle loan management system for JJS Multicab Trading in Blazor, covering amortization, payment allocation, restructuring, and reporting (since November 2025).</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <div class="timeline__top">
+                <h3>IT Staff / System Developer</h3>
+                <span class="timeline__date">Jul 2018 — Mar 2022</span>
+              </div>
+              <p class="timeline__company">Sta. Ana Multipurpose Cooperative (SAMULCO)</p>
+              <ul>
+                <li>Developed and supported in-house systems and provided day-to-day IT support for the cooperative.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">04 — Projects</span>
+          <h2 class="section__title">Selected work</h2>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Project filters">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="web">Web apps</button>
+          <button class="filter" data-filter="media">Media</button>
+          <button class="filter" data-filter="tool">Tools</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project reveal" data-tags="web media">
+            <div class="project__banner project__banner--1">
+              <span class="project__glyph">▶</span>
+            </div>
+            <div class="project__body">
+              <div class="project__tags"><span>ASP.NET MVC</span><span>Shaka Player</span><span>Azure</span></div>
+              <h3>nextSPOT Media Player</h3>
+              <p>Web-based media review platform with a customized Shaka Player UI, diagonal watermarking, adaptive streaming from Azure Blob Storage, and a redesigned Bootstrap 5 login flow.</p>
+              <div class="project__links">
+                <span>Client project · private</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="media tool">
+            <div class="project__banner project__banner--2">
+              <span class="project__glyph">☁</span>
+            </div>
+            <div class="project__body">
+              <div class="project__tags"><span>FFmpeg</span><span>Bento4</span><span>DASH</span></div>
+              <h3>DASH Packaging Pipeline</h3>
+              <p>Batch pipeline that converts ProRes masters to H.264/AAC and packages them as DASH streams, with UTF-8-safe subtitle handling for Azure App Service.</p>
+              <div class="project__links">
+                <span>Client project · private</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="media tool">
+            <div class="project__banner project__banner--3">
+              <span class="project__glyph">◈</span>
+            </div>
+            <div class="project__body">
+              <div class="project__tags"><span>JavaScript</span><span>C#</span><span>Shaka Player</span></div>
+              <h3>SMPTE Timecode Library</h3>
+              <p>Drop-frame–aware timecode conversion in JavaScript with a matching C# port, powering a custom frame-accurate timecode element in the player.</p>
+              <div class="project__links">
+                <span>Client project · private</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="tool">
+            <div class="project__banner project__banner--4">
+              <span class="project__glyph">⌘</span>
+            </div>
+            <div class="project__body">
+              <div class="project__tags"><span>.NET Console</span><span>EF Core</span><span>MailKit</span></div>
+              <h3>AccessPolicyEnforcer</h3>
+              <p>Clean Architecture console app that evaluates access policies and sends templated HTML email notifications, with a custom console log formatter.</p>
+              <div class="project__links">
+                <span>Client project · private</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="web">
+            <div class="project__banner project__banner--5">
+              <span class="project__glyph">⎔</span>
+            </div>
+            <div class="project__body">
+              <div class="project__tags"><span>Blazor</span><span>Telerik</span><span>SqlSugar</span><span>MariaDB</span></div>
+              <h3>Vehicle Loan Management</h3>
+              <p>Loan system for a multicab dealer: flat-rate amortization schedules, oldest-due-first payment allocation, due-date rescheduling, loan restructuring, and printable statements.</p>
+              <div class="project__links">
+                <span>Freelance · private</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="web">
+            <div class="project__banner project__banner--6">
+              <span class="project__glyph">▤</span>
+            </div>
+            <div class="project__body">
+              <div class="project__tags"><span>Blazor</span><span>Fluent UI</span><span>EF Core</span><span>MariaDB</span></div>
+              <h3>Inventory &amp; POS</h3>
+              <p>Single-store inventory and cash point-of-sale system built on Clean Architecture, designed so multi-store and additional payment types can be added later.</p>
+              <div class="project__links">
+                <span>In development</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-card__text">
+            <span class="section__tag">05 — Contact</span>
+            <h2 class="section__title">Let's build something reliable</h2>
+            <p>
+              Have a project, a system that needs modernizing, or a role you'd
+              like to discuss? Send me a message and I'll get back to you.
+            </p>
+            <ul class="contact-list">
+              <!-- TODO: replace the placeholders below with your real contact details -->
+              <li><span>Email</span><a href="mailto:your-email@example.com">your-email@example.com</a></li>
+              <li><span>LinkedIn</span><a href="#" target="_blank" rel="noopener">linkedin.com/in/your-profile</a></li>
+              <li><span>GitHub</span><a href="#" target="_blank" rel="noopener">github.com/your-username</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Judems “Demz” Daub. Built with plain HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
